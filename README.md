@@ -61,3 +61,27 @@ CSV/TSV ──(generate_metadata_imports.py)──> インポート用ZIP ──
   doi     = {10.24669/axies.2025.0\_702}
 }
 ```
+
+```bibtex
+@article{jacn2026,
+  title   = {生成AIを用いた研究データのメタデータ生成と機関リポジトリへの登録},
+  author  = {渡邉 優 and 茂木 光志 and 松原 茂樹},
+  journal = {学術情報処理研究},
+  volume  = {30},
+  number  = {1},
+  pages   = {135-142},
+  year    = {2026},
+  month   = {12},
+  doi     = {10.24669/jacn.30\_0054},
+  url     = {https://www.jstage.jst.go.jp/article/jacn/30/1/30_0054/_article/-char/ja}
+}
+```
+
+```bibtex
+@article{axies2026,
+  title   = {生成AIを用いた研究データのメタデータ生成とリポジトリへの登録：論文におけるURL引用の分類とREADMEの活用},
+  author  = {岡田 怜真 and 茂木 光志 and 松原 茂樹},
+  journal = {大学ICT推進協議会 2026年度 年次大会 (AXIES2026)},
+  year    = {2026}
+}
+```
